@@ -1,0 +1,12 @@
+{
+  "name": "pim-ws-mock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local mock of the Akeneo PIM realtime (co-editor presence) Socket.IO server",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.2"
+  }
+}
